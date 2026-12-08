@@ -169,7 +169,7 @@ switch (pagamento) {
 }
 
 
-if (confirm("Seu pedido: \n Cliente: "+ nome +"\n Tamanho: "+tamanho+"\n Sabor: "+sabor+"\n Borda recheada: "+borda+"\n Refrigerante: "+refrigerante+"\n Recebimento: "+entrega+"\n endereço: "+endereco+"\n Pagamento: "+tipo_pagamento+"\n Subtotal: "+subtotal+"\n Desconto: "+desconto+"\n Total: "+total+"\n Deseja confirmar o pedido?")){
+if (confirm("Seu pedido: \n Cliente: "+ nome +"\n Tamanho: "+tamanho+"\n Sabor: "+sabor+"\n Borda recheada: "+borda+"\n Refrigerante: "+refrigerante+"\n Recebimento: "+entrega+"\n Endereço: "+endereço+"\n Pagamento: "+tipo_pagamento+"\n Subtotal: "+subtotal+"\n Desconto: "+desconto+"\n Total: "+total+"\n Deseja confirmar o pedido?")){
         alert("Pedido realizado")
     }else{
         alert("Pedido cancelado")
